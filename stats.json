@@ -1,8 +1,8 @@
 {
-  "solved": 272,
+  "solved": 273,
   "easy": 81,
   "medium": 164,
-  "hard": 27,
+  "hard": 28,
   "solvedSlugs": [
     "two-sum",
     "add-two-numbers",
@@ -275,6 +275,7 @@
     "network-delay-time",
     "gas-station",
     "jump-game-ii",
-    "minimum-number-of-arrows-to-burst-balloons"
+    "minimum-number-of-arrows-to-burst-balloons",
+    "candy"
   ]
 }
