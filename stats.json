@@ -1,7 +1,7 @@
 {
-  "solved": 270,
+  "solved": 271,
   "easy": 81,
-  "medium": 162,
+  "medium": 163,
   "hard": 27,
   "solvedSlugs": [
     "two-sum",
@@ -273,6 +273,7 @@
     "design-hashmap",
     "house-robber-ii",
     "network-delay-time",
-    "gas-station"
+    "gas-station",
+    "jump-game-ii"
   ]
 }
