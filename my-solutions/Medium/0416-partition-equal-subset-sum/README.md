@@ -1,3 +1,8 @@
+# Partition Equal Subset Sum
+
+### Difficulty: Medium
+### Topics: Array, Dynamic Programming, Knapsack Problem, 0-1 Knapsack
+
 <p>Given an integer array <code>nums</code>, return <code>true</code> <em>if you can partition the array into two subsets such that the sum of the elements in both subsets is equal or </em><code>false</code><em> otherwise</em>.</p>
 
 <p>&nbsp;</p>
