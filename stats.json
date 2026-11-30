@@ -1,7 +1,7 @@
 {
-  "solved": 271,
+  "solved": 272,
   "easy": 81,
-  "medium": 163,
+  "medium": 164,
   "hard": 27,
   "solvedSlugs": [
     "two-sum",
@@ -274,6 +274,7 @@
     "house-robber-ii",
     "network-delay-time",
     "gas-station",
-    "jump-game-ii"
+    "jump-game-ii",
+    "minimum-number-of-arrows-to-burst-balloons"
   ]
 }
