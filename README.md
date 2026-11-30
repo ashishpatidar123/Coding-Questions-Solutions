@@ -6,6 +6,7 @@ This repository contains my algorithmic solutions, automatically organized by to
 - [Sudoku Solver](./my-solutions/Hard/0037-sudoku-solver)
 
 ## Array
+- [Jump Game II](./my-solutions/Medium/0045-jump-game-ii)
 - [Kth Largest Element in an Array](./my-solutions/Medium/0215-kth-largest-element-in-an-array)
 - [Gas Station](./my-solutions/Medium/0134-gas-station)
 - [House Robber II](./my-solutions/Medium/0213-house-robber-ii)
