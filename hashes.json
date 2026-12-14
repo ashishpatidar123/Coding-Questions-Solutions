@@ -855,5 +855,8 @@
   "maximum-profit-in-job-scheduling": [
     "0cff63d55b57a753ec4280278479a216d1bda0136a22cfc2b137f6cbd7506bf8",
     "79f8637285d480f6a91390927edab23963ef07b8876ecd17d39aef1371e03010"
+  ],
+  "sliding-window-maximum": [
+    "28abed7ece654d9edb1fcc1ab17eaf872dfb005ebce6517fac3cb76ed2eeb34e"
   ]
 }
