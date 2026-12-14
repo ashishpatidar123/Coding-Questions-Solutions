@@ -1,8 +1,8 @@
 {
-  "solved": 276,
+  "solved": 277,
   "easy": 81,
   "medium": 164,
-  "hard": 31,
+  "hard": 32,
   "solvedSlugs": [
     "two-sum",
     "add-two-numbers",
@@ -279,6 +279,7 @@
     "candy",
     "binary-tree-maximum-path-sum",
     "maximum-profit-in-job-scheduling",
-    "sliding-window-maximum"
+    "sliding-window-maximum",
+    "count-subarrays-with-fixed-bounds"
   ]
 }
