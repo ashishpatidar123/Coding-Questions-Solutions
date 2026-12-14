@@ -6,6 +6,7 @@ This repository contains my algorithmic solutions, automatically organized by to
 - [Sudoku Solver](./my-solutions/Hard/0037-sudoku-solver)
 
 ## Array
+- [Maximum Profit in Job Scheduling](./my-solutions/Hard/1352-maximum-profit-in-job-scheduling)
 - [Partition Equal Subset Sum](./my-solutions/Medium/0416-partition-equal-subset-sum)
 - [Candy](./my-solutions/Hard/0135-candy)
 - [Minimum Number of Arrows to Burst Balloons](./my-solutions/Medium/0452-minimum-number-of-arrows-to-burst-balloons)
