@@ -1,8 +1,8 @@
 {
-  "solved": 274,
+  "solved": 275,
   "easy": 81,
   "medium": 164,
-  "hard": 29,
+  "hard": 30,
   "solvedSlugs": [
     "two-sum",
     "add-two-numbers",
@@ -277,6 +277,7 @@
     "jump-game-ii",
     "minimum-number-of-arrows-to-burst-balloons",
     "candy",
-    "binary-tree-maximum-path-sum"
+    "binary-tree-maximum-path-sum",
+    "maximum-profit-in-job-scheduling"
   ]
 }
