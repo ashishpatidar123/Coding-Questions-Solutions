@@ -859,5 +859,8 @@
   "sliding-window-maximum": [
     "28abed7ece654d9edb1fcc1ab17eaf872dfb005ebce6517fac3cb76ed2eeb34e",
     "988291ecd314dc6c80cf15b8ab4f0f00aee01793248015358d5fc39981d4f4b8"
+  ],
+  "count-subarrays-with-fixed-bounds": [
+    "8a592d97233058b62b1123e394120198d32ba25474215a3a9357132facac0cbf"
   ]
 }
