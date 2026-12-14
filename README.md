@@ -6,6 +6,7 @@ This repository contains my algorithmic solutions, automatically organized by to
 - [Sudoku Solver](./my-solutions/Hard/0037-sudoku-solver)
 
 ## Array
+- [Sliding Window Maximum](./my-solutions/Hard/0239-sliding-window-maximum)
 - [Maximum Profit in Job Scheduling](./my-solutions/Hard/1352-maximum-profit-in-job-scheduling)
 - [Partition Equal Subset Sum](./my-solutions/Medium/0416-partition-equal-subset-sum)
 - [Candy](./my-solutions/Hard/0135-candy)
@@ -348,3 +349,9 @@ This repository contains my algorithmic solutions, automatically organized by to
 
 ## 0-1 Knapsack
 - [Partition Equal Subset Sum](./my-solutions/Medium/0416-partition-equal-subset-sum)
+
+## Queue
+- [Sliding Window Maximum](./my-solutions/Hard/0239-sliding-window-maximum)
+
+## Monotonic Queue
+- [Sliding Window Maximum](./my-solutions/Hard/0239-sliding-window-maximum)
