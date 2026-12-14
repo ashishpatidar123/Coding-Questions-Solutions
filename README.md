@@ -6,6 +6,7 @@ This repository contains my algorithmic solutions, automatically organized by to
 - [Sudoku Solver](./my-solutions/Hard/0037-sudoku-solver)
 
 ## Array
+- [Count Subarrays With Fixed Bounds](./my-solutions/Hard/2527-count-subarrays-with-fixed-bounds)
 - [Sliding Window Maximum](./my-solutions/Hard/0239-sliding-window-maximum)
 - [Maximum Profit in Job Scheduling](./my-solutions/Hard/1352-maximum-profit-in-job-scheduling)
 - [Partition Equal Subset Sum](./my-solutions/Medium/0416-partition-equal-subset-sum)
