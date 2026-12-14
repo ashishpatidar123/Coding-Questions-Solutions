@@ -1,8 +1,8 @@
 {
-  "solved": 273,
+  "solved": 274,
   "easy": 81,
   "medium": 164,
-  "hard": 28,
+  "hard": 29,
   "solvedSlugs": [
     "two-sum",
     "add-two-numbers",
@@ -276,6 +276,7 @@
     "gas-station",
     "jump-game-ii",
     "minimum-number-of-arrows-to-burst-balloons",
-    "candy"
+    "candy",
+    "binary-tree-maximum-path-sum"
   ]
 }
