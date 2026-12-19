@@ -1,7 +1,7 @@
 {
-  "solved": 277,
+  "solved": 278,
   "easy": 81,
-  "medium": 164,
+  "medium": 165,
   "hard": 32,
   "solvedSlugs": [
     "two-sum",
@@ -280,6 +280,7 @@
     "binary-tree-maximum-path-sum",
     "maximum-profit-in-job-scheduling",
     "sliding-window-maximum",
-    "count-subarrays-with-fixed-bounds"
+    "count-subarrays-with-fixed-bounds",
+    "cheapest-flights-within-k-stops"
   ]
 }
