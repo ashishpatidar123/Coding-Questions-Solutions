@@ -120,6 +120,7 @@ This repository contains my algorithmic solutions, automatically organized by to
 - [Maximum Subarray](./my-solutions/Medium/0053-maximum-subarray)
 
 ## Dynamic Programming
+- [Cheapest Flights Within K Stops](./my-solutions/Medium/0803-cheapest-flights-within-k-stops)
 - [Binary Tree Maximum Path Sum](./my-solutions/Hard/0124-binary-tree-maximum-path-sum)
 - [Climbing Stairs](./my-solutions/Easy/0070-climbing-stairs)
 - [Edit Distance](./my-solutions/Medium/0072-edit-distance)
